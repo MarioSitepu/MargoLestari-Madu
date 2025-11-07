@@ -1,0 +1,248 @@
+@import url('https://fonts.cdnfonts.com/css/nort');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Nort', -apple-system, Roboto, Helvetica, sans-serif;
+}
+
+.product-page {
+  width: 100%;
+  max-width: 1440px;
+  min-height: 100vh;
+  background: #FFDE7D;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  padding: 60px 0;
+}
+
+.page-title {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  margin-bottom: 48px;
+}
+
+.title-produk {
+  font-size: 48px;
+  font-weight: 800;
+  color: #000;
+  margin-right: 11px;
+}
+
+.title-kami-wrapper {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.title-kami {
+  font-size: 48px;
+  font-weight: 800;
+  color: #00B8A9;
+}
+
+.title-underline {
+  width: 116px;
+  height: 11px;
+  background: #000;
+  margin-top: -6px;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 382px);
+  gap: 72px;
+  justify-content: center;
+  width: 100%;
+  max-width: 1290px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.product-card {
+  width: 382px;
+  height: 587px;
+  background: #00B8A9;
+  border-radius: 4px;
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+  position: relative;
+}
+
+.product-image {
+  width: 165px;
+  height: 380px;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  top: 38px;
+  object-fit: contain;
+}
+
+.product-name {
+  font-size: 24px;
+  font-weight: 500;
+  color: #FFDE7D;
+  position: absolute;
+  left: 24px;
+  top: 421px;
+  width: 158px;
+}
+
+.product-description {
+  font-size: 14px;
+  font-weight: 400;
+  color: #000;
+  line-height: 1.5;
+  position: absolute;
+  left: 24px;
+  top: 457px;
+  width: calc(100% - 48px);
+}
+
+.product-footer {
+  position: absolute;
+  left: 24px;
+  bottom: 22px;
+  width: calc(100% - 48px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.product-price {
+  display: flex;
+  align-items: flex-start;
+  gap: 3px;
+}
+
+.price-currency {
+  font-size: 15px;
+  font-weight: 500;
+  color: #000;
+  margin-top: 9px;
+}
+
+.price-amount {
+  font-size: 24px;
+  font-weight: 500;
+  color: #FFDE7D;
+}
+
+.cart-button {
+  width: 24px;
+  height: 24px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  transition: transform 0.2s ease;
+}
+
+.cart-button:hover {
+  transform: scale(1.1);
+}
+
+.cart-button svg {
+  width: 24px;
+  height: 24px;
+}
+
+/* Large Desktop Styles (1440px+) */
+@media (min-width: 1440px) {
+  .products-grid {
+    gap: 5vw;
+  }
+}
+
+/* Desktop and Tablet Styles */
+@media (max-width: 1439px) and (min-width: 768px) {
+  .product-page {
+    padding: 40px 0;
+  }
+
+  .products-grid {
+    grid-template-columns: repeat(2, minmax(300px, 382px));
+    gap: 40px;
+    padding: 0 40px;
+  }
+
+  .product-card {
+    width: 100%;
+  }
+
+  .title-produk,
+  .title-kami {
+    font-size: 40px;
+  }
+}
+
+/* Mobile Styles */
+@media (max-width: 767px) {
+  .product-page {
+    padding: 32px 16px;
+  }
+
+  .page-title {
+    margin-bottom: 32px;
+  }
+
+  .title-produk,
+  .title-kami {
+    font-size: 32px;
+  }
+
+  .products-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 0;
+  }
+
+  .product-card {
+    width: 100%;
+    max-width: 382px;
+    margin: 0 auto;
+  }
+
+  .product-image {
+    width: 140px;
+    height: 320px;
+  }
+
+  .product-name {
+    font-size: 20px;
+  }
+
+  .product-description {
+    font-size: 13px;
+  }
+}
+
+/* Small Mobile Styles */
+@media (max-width: 480px) {
+  .product-page {
+    padding: 24px 12px;
+  }
+
+  .title-produk,
+  .title-kami {
+    font-size: 28px;
+  }
+
+  .title-underline {
+    width: 90px;
+    height: 8px;
+  }
+
+  .product-image {
+    width: 120px;
+    height: 280px;
+  }
+}
